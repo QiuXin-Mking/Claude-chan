@@ -1,0 +1,33 @@
+{
+  "input": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-26-16-53-50\\eva-lineart\\assets\\candidates\\asuka-langley-souryuu.jpg",
+  "input_sha256": "56c7e6ac6088ed8474108118f990e1f970b7b1ea284162581ca95c59b250ae82",
+  "original_size": [
+    225,
+    350
+  ],
+  "canvas_px": [
+    2494,
+    4994
+  ],
+  "board_mm": [
+    49.87,
+    99.87
+  ],
+  "pixel_pitch_mm": [
+    0.019995990376904568,
+    0.01999799759711654
+  ],
+  "scale": 11.084444444444445,
+  "pasted_size": [
+    2494,
+    3880
+  ],
+  "threshold": 130,
+  "threshold_source": "manual",
+  "invert": false,
+  "ink_pixels": 5084303,
+  "ink_fraction": 0.40821262981496,
+  "output": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-26-16-53-50\\eva-lineart\\INK-asuka-langley-souryuu.png",
+  "output_sha256": "3b9414403de4d17cb0ec11b5ca56919517938120f0ee1dfcf3c93c28827c53a2",
+  "note": "自动阈值结果必须人工目检；语义归属与ROI圈选仍需人工完成。"
+}

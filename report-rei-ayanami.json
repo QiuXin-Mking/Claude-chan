@@ -1,0 +1,33 @@
+{
+  "input": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-26-16-53-50\\eva-lineart\\assets\\candidates\\rei-ayanami.jpg",
+  "input_sha256": "a647648e83586e3b2cfd185bb9b4961965fd0b9eb3f58077b7728c4a77317814",
+  "original_size": [
+    225,
+    350
+  ],
+  "canvas_px": [
+    2494,
+    4994
+  ],
+  "board_mm": [
+    49.87,
+    99.87
+  ],
+  "pixel_pitch_mm": [
+    0.019995990376904568,
+    0.01999799759711654
+  ],
+  "scale": 11.084444444444445,
+  "pasted_size": [
+    2494,
+    3880
+  ],
+  "threshold": 130,
+  "threshold_source": "manual",
+  "invert": false,
+  "ink_pixels": 2165505,
+  "ink_fraction": 0.17386581620478656,
+  "output": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-26-16-53-50\\eva-lineart\\INK-rei-ayanami.png",
+  "output_sha256": "520cdff8c9d7e0fcf7e6d3c462956d75297d552c60f74fbcd1924e36921b5580",
+  "note": "自动阈值结果必须人工目检；语义归属与ROI圈选仍需人工完成。"
+}

@@ -1,0 +1,33 @@
+{
+  "input": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-26-16-53-50\\eva-lineart\\assets\\candidates\\kaworu-nagisa.jpg",
+  "input_sha256": "8c0dbf8b9b31558361185e203e29ada938354026d23000e72b4b2042694f34f2",
+  "original_size": [
+    225,
+    350
+  ],
+  "canvas_px": [
+    2494,
+    4994
+  ],
+  "board_mm": [
+    49.87,
+    99.87
+  ],
+  "pixel_pitch_mm": [
+    0.019995990376904568,
+    0.01999799759711654
+  ],
+  "scale": 11.084444444444445,
+  "pasted_size": [
+    2494,
+    3880
+  ],
+  "threshold": 130,
+  "threshold_source": "manual",
+  "invert": false,
+  "ink_pixels": 4069052,
+  "ink_fraction": 0.32669933671809537,
+  "output": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-26-16-53-50\\eva-lineart\\INK-kaworu-nagisa.png",
+  "output_sha256": "fc7996ee9053e2f9452cd05b5d68d5484ffb0c23b65a48c121acf9d8058d14e5",
+  "note": "自动阈值结果必须人工目检；语义归属与ROI圈选仍需人工完成。"
+}
