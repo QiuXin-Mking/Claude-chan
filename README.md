@@ -16,6 +16,8 @@
 | `ELEMENTS-claude-bold.png` | 白丝印层 | 2494×4994，严格 0/255，文字/边框/仪表 UI |
 | `PREVIEW-claude-bold-fixed.png` | 预览 | 黑底 + 金图 + 白丝印的合成效果 |
 | `INK-claude-bold-fixed.png` | 中间层 | 二值化人物遮罩（0=墨，255=空），SVG 的源 |
+| `claude-lineart-solo.png` | 线稿单图 | 纯人物白底黑线，2253×3360，无 UI/板框 |
+| `claude-lineart-solo.svg` | 线稿矢量单图 | 上面单图的矢量版，裁 viewBox 后缩放无损 |
 
 **画布**：2494 × 4994 px ↔ 49.87 × 99.87 mm，约 50 px/mm。
 **极性**：人物层与丝印层均为黑=有效图形、白=空。
