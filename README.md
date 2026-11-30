@@ -38,6 +38,21 @@
 
 复现：`python gen_background_scene.py`。源图在 `assets/generated/Vertical_monochrome_anime_back_2026-11-30T01-23-54.png`，因版权原因未纳入仓库。
 
+## 带脚主图（全身版）
+
+在 v1.0 bold 参数不变的前提下，把人物裁切从 `y=0..1410` 扩到完整 `y=0..1536`，保留靴子；同时把 bold→bold-fixed 的嘴角补线 diff 原样贴回，五官不倒退。
+
+| 文件 | 层 | 说明 |
+|---|---|---|
+| `INK-claude-main-feet.png` | 中间层 | 严格 0/255 的带脚人物遮罩，人物 2400×3600，bbox 到 y=4019 |
+| `GOLD-claude-main-feet.svg` | 沉金层 | 702 个路径合并到同一 `<path>`，evenodd 挖孔，矢量无损 |
+| `PREVIEW-claude-main-feet.png` | 预览 | 纯黑底 + 亮金带脚人物 |
+| `PREVIEW-claude-scene-feet-main.png` | 预览 | 场景背景 + 带脚人物，无丝印组件 |
+| `PREVIEW-claude-scene-feet.png` | 预览 | 上面再加白丝印梗组件 |
+| `make_main_feet.py` | 脚本 | 从源图确定性生成上述层与预览 |
+
+复现：`python make_main_feet.py`。它与 `PREVIEW-claude-main.png`（半身）并存，未覆盖 v1.0。
+
 打样时把 `GOLD-*.svg` 作为沉金图形导入 EDA，`ELEMENTS-*.png` 作为白丝印图形；`PREVIEW-*` 只用于沟通，不是生产层。
 
 ---
