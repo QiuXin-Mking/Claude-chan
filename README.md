@@ -24,6 +24,20 @@
 **画布**：2494 × 4994 px ↔ 49.87 × 99.87 mm，约 50 px/mm。
 **极性**：人物层与丝印层均为黑=有效图形、白=空。
 
+## 场景背景实验（替换星芒花纹）
+
+不再使用平铺星芒，改用 AI 生成的雨后屋顶场景：云层、月亮、城市天际线、围栏与积水反光。裁掉底部水印后转成两层沉金底图，中央留空给人物，背景压暗不与人物抢层次。
+
+| 文件 | 层 | 说明 |
+|---|---|---|
+| `BG-claude-scene-line.png` | 沉金背景线 | 2494×4994，严格 0/255，场景轮廓与反光细线，约 5px 线宽 |
+| `BG-claude-scene-block.png` | 沉金背景块 | 2494×4994，严格 0/255，云层与地面大面积暗块 |
+| `PREVIEW-claude-scene-main.png` | 预览 | 场景背景 + 亮金人物，无丝印组件 |
+| `PREVIEW-claude-scene.png` | 预览 | 上面再加白丝印梗组件 |
+| `gen_background_scene.py` | 脚本 | 从 AI 场景图确定性生成上述层与预览 |
+
+复现：`python gen_background_scene.py`。源图在 `assets/generated/Vertical_monochrome_anime_back_2026-11-30T01-23-54.png`，因版权原因未纳入仓库。
+
 打样时把 `GOLD-*.svg` 作为沉金图形导入 EDA，`ELEMENTS-*.png` 作为白丝印图形；`PREVIEW-*` 只用于沟通，不是生产层。
 
 ---
